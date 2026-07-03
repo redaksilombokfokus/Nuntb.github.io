@@ -1,12 +1,19 @@
 # PWNU NTB WordPress Theme (pwntb-theme)
 
-Ini adalah scaffolding tema WordPress minimal yang saya buat untuk Anda sebagai permulaan. File ditempatkan di folder `pwntb-theme/`.
+Versi ini telah diperluas untuk mencerminkan struktur dan fungsi situs referensi nuntb.or.id.
 
-Instalasi manual (di WordPress):
-1. Unduh ZIP cabang `pwntb-theme` dari GitHub (tautan diberikan setelah commit).
-2. Login ke dashboard WordPress -> Appearance -> Themes -> Add New -> Upload Theme, lalu pilih ZIP.
-3. Aktifkan tema.
+Perubahan utama:
+- Tambah Custom Post Types: Berita, Artikel, Agenda, Galeri, Pesantren, Pengurus
+- Tambah taxonomies: kategori_berita, wilayah, lembaga
+- Template dasar: single-berita.php, archive-berita.php, page template Profil dan Muktamar
+- theme setup: image sizes, editor palette, widget areas
+- enqueue: conditional Google Maps script (silakan tambahkan API key di inc/enqueue.php)
 
-Catatan pengembangan:
-- Tema ini adalah scaffolding minimal. Lanjutkan dengan menambahkan pola blok (block patterns), ACF fields, template lebih lengkap, style, dan integrasi pihak ketiga.
-- Semua string menggunakan text-domain `pwntb`.
+Langkah selanjutnya:
+- Tambahkan ACF (atau register_meta) untuk field event date, lokasi, koordinat, social links untuk pengurus.
+- Tambahkan pola blok (block patterns) untuk hero, featured news, program cards.
+- Buat contoh konten (XML/JSON) untuk demo pada instalasi WordPress.
+
+Instalasi:
+- Aktifkan theme dari wp-content/themes/pwntb-theme.
+- Pastikan plugins: Advanced Custom Fields (rekomendasi), SEO, Contact Form tersedia.
